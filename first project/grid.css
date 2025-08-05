@@ -1,0 +1,20 @@
+.container{
+    display: grid;
+    gap: 50px;
+    background-color: darkviolet;
+    padding: 10px;
+    grid-template-columns: auto auto auto;
+}
+.container > div{
+background-color: aqua;
+border: 1px solid black ;
+padding: 10px;
+font-size: 30px;
+text-align: center;
+}
+.item1{
+    grid-column-start: 1;
+    grid-column-start: 3;
+    grid-column-start: 1/span 2;
+}
+
